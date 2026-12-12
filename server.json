@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "bot.sipi/agent-prechecks",
+  "title": "Sipiteno Agent Pre-Checks (paid MCP tools over x402)",
+  "description": "Remote MCP server with 336 paid tools priced per call in USDC on Base via x402 v2: seller trust verdicts (can-i-pay, seller safety, payTo stability, price drift), transaction and signature guards (sign-or-stop), package guards, preflights, delivery proofs, EU VAT, IBAN, ECB FX, UK company registers, citable source search. Free tier: list_tools_pricing always free; 20 free useful calls per wallet per UTC day for sign-or-stop and source_search.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sipiteno.com/mcp"
+    }
+  ],
+  "websiteUrl": "https://sipiteno.com/x402-mcp-server",
+  "icons": [
+    {
+      "src": "https://sipiteno.com/favicon.ico",
+      "sizes": ["32x32"],
+      "mimeType": "image/x-icon"
+    }
+  ]
+}

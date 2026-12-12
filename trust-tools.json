@@ -1,0 +1,42 @@
+{
+ "server": "https://sipiteno.com/mcp",
+ "tools_count": 334,
+ "trust_tools": [
+  {
+   "url": "https://sipiteno.com/api/x402/sign-or-stop",
+   "description": "Ask before your agent signs: send a Base transaction or EIP-712 payload, get allow, warn or block with reasons. Flags approvals to plain wallets, unlimited allowances, Permit2/Seaport drains, OFAC add"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-check-endpoint",
+   "description": "Pre-payment safety check for any x402 endpoint. We GET the endpoint without paying and grade the payment request: 402 answered, challenge valid base64 JSON, scheme exact, network base, payTo well-form"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-agent-trust-ladder",
+   "description": "Agent trust ladder: where does an ERC-8004 agent sit before you pay it. Live check against the public Onchain Agent Intel index: reachable, x402 support, settled payments, MCP/OpenAPI tool counts. Ver"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-delivery-proof",
+   "description": "Settlement is not delivery: an on-chain x402 tx proves payment but not what the endpoint returned. Grade your evidence into one canonical dispute-ready receipt: payment reference, response hash, endpo"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-dispute-pack",
+   "description": "A buyer demands a refund on a paid x402 job. This turns your delivery evidence into a same-day dispute-response letter with a receipt block: defend it, partially defend it, or refund with goodwill ins"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-payto-stability",
+   "description": "x402-payto-stability: is an x402 seller's payTo address and pricing stable before your agent pays them? Pulls the seller's live x402-list.com record (uptime 30d, conformance grade, price stability, di"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-price-drift",
+   "description": "x402-price-drift: did the seller you budgeted quietly change their price? Pulls their price_changed timeline from x402-list's public change log for your look-back window, compares old vs new prices pe"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-seller-safety",
+   "description": "x402-seller-safety: one-call composite verdict before your agent pays a new x402 seller. Combines payTo-change history (rug signal), delist-risk clock (30-day offline wall) and price-drift record into"
+  },
+  {
+   "url": "https://sipiteno.com/api/x402/x402-can-i-pay",
+   "description": "x402-can-i-pay: one word before your agent pays a new seller - pay, pay_with_limits, or do_not_pay. Composes probe history, payTo/price change log, a fresh live 402 conformance check and third-party c"
+  }
+ ]
+}
