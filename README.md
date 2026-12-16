@@ -1,6 +1,6 @@
 # Sipiteno MCP Server (agent-prechecks)
 
-Remote MCP server: **`https://sipiteno.com/mcp`** — 336 paid tools for AI agents, priced per call in USDC on Base via x402 v2. No accounts, no API keys, no subscriptions. Payments settle on-chain, per call.
+Remote MCP server: **`https://sipiteno.com/mcp`** — 601 paid tools for AI agents, priced per call in USDC on Base via x402 v2. No accounts, no API keys, no subscriptions. Payments settle on-chain, per call.
 
 Published in the [official MCP registry](https://registry.modelcontextprotocol.io) as `bot.sipi/agent-prechecks` (DNS-verified on sipi.bot). Also available as plain HTTP x402 APIs at [sipiteno.com/x402-catalog](https://sipiteno.com/x402-catalog).
 
@@ -37,6 +37,6 @@ Start with `list_tools_pricing` (always free) for the full catalog with prices.
 
 - `server.json` — MCP registry manifest (remote, streamable-http)
 - `trust-tools.json` — the buyer-trust tool set with URLs and descriptions
-- Catalog: `https://sipiteno.com/.well-known/x402` (all 336 tools with prices)
+- Catalog: `https://sipiteno.com/.well-known/x402` (all 601 tools with prices)
 
 Signals, not guarantees.
