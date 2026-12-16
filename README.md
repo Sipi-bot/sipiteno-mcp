@@ -29,10 +29,6 @@ Streamable HTTP, stateless JSON-RPC. Unpaid call → `PaymentRequired` with pric
 
 Start with `list_tools_pricing` (always free) for the full catalog with prices.
 
-## Proof of demand
-
-273 settled payments from 10 unique payer wallets in one week, 3 wallets returned to pay again (Ontario Protocol payer ledger, 12 Dec 2026). Market context: ~$2.1M x402 volume / 30 days across 8.7M transactions (x402stats, Dec 2026) — treat headline volume with caution, a share comes from multi-seller agent wallets.
-
 ## Files
 
 - `server.json` — MCP registry manifest (remote, streamable-http)
@@ -40,3 +36,14 @@ Start with `list_tools_pricing` (always free) for the full catalog with prices.
 - Catalog: `https://sipiteno.com/.well-known/x402` (all 601 tools with prices)
 
 Signals, not guarantees.
+
+## Agent API pages
+
+- Setup for Claude, ChatGPT and Cursor: https://sipiteno.com/connect
+- EU VAT number validation (VIES), $0.01 per call: https://sipiteno.com/eu-vat-number-validation-api
+- IBAN validation, $0.005 per call: https://sipiteno.com/iban-validation-api
+- OFAC sanctions screening, $0.005 per call: https://sipiteno.com/sanctions-screening-api
+- llms.txt: https://sipiteno.com/llms.txt
+
+Every route has a free preview (append `-preview`) that returns the same result with `charged:false`.
+
