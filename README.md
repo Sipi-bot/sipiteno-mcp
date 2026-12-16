@@ -22,10 +22,13 @@ Streamable HTTP, stateless JSON-RPC. Unpaid call → `PaymentRequired` with pric
 |---|---|---|
 | One-word verdict before paying a new x402 seller: pay / pay_with_limits / do_not_pay | `x402_can_i_pay` | $0.003 |
 | Full safety grade of a seller (payTo history, price drift, uptime, conformance) | `x402_seller_safety` | $0.002 |
-| Guard a transaction or signature before the agent signs | `sign_or_stop` | $0.01 (20 free/day) |
-| Proof that a paid API call actually delivered | `x402_delivery_proof` | $0.002 |
-| Citable search over Wikipedia, Crossref, OpenAlex | `source_search` | $0.005 (20 free/day) |
-| EU VAT rate, IBAN check, ECB FX, UK officers/PSC | `vat_check`, `iban_check`, `fx_rate`, `uk_officers_psc` | $0.002 |
+| Guard a transaction or signature before the agent signs | `sign_or_stop` | $0.01 |
+| Proof that a paid API call actually delivered | `x402_delivery_proof` | $0.005 |
+| Citable search over Wikipedia, Crossref, OpenAlex | `source_search` | $0.005 |
+| EU VAT number validation (is the VAT number registered in VIES; does not return a VAT rate) | `vat_check` | $0.01 |
+| IBAN validation | `iban_check` | $0.005 |
+| ECB currency conversion | `fx_rate` | $0.002 |
+| UK company officers and persons with significant control | `uk_officers_psc` | $0.02 |
 
 Start with `list_tools_pricing` (always free) for the full catalog with prices.
 
