@@ -1,5 +1,7 @@
 # Sipiteno MCP Server (agent-prechecks)
 
+[![Listed on MCP Collection](https://mcpcollection.com/badge/bot-sipi-agent-prechecks-sipiteno-mcp.svg)](https://mcpcollection.com/server/bot-sipi-agent-prechecks-sipiteno-mcp)
+
 Remote MCP server: **`https://sipiteno.com/mcp`** — 602 paid tools for AI agents, priced per call in USDC on Base via x402 v2. No accounts, no API keys, no subscriptions. Payments settle on-chain, per call.
 
 Published in the [official MCP registry](https://registry.modelcontextprotocol.io) as `bot.sipi/agent-prechecks` (DNS-verified on sipi.bot). Also available as plain HTTP x402 APIs at [sipiteno.com/x402-catalog](https://sipiteno.com/x402-catalog).
