@@ -2,7 +2,12 @@
 
 [![Listed on MCP Collection](https://mcpcollection.com/badge/bot-sipi-agent-prechecks-sipiteno-mcp.svg)](https://mcpcollection.com/server/bot-sipi-agent-prechecks-sipiteno-mcp)
 
-Remote MCP server: **`https://sipiteno.com/mcp`** — 602 paid tools for AI agents, priced per call in USDC on Base via x402 v2. No accounts, no API keys, no subscriptions. Payments settle on-chain, per call.
+Remote MCP server: **`https://sipiteno.com/mcp`**
+
+Pre-action checks for AI agents, pay per call, no API key. Pay-per-call checks your agent runs before it pays, signs, or ships: x402 endpoint preflight, EU VAT, IBAN and OFAC payee checks, sanctions screening, Base token and transaction safety, and package guard. Every tool has a free preview. Paid calls $0.001 to $1.50 in USDC via x402, MPP Tempo too. No API key, no account, no subscription. Payments settle on-chain, per call.
+
+Live catalog: https://sipiteno.com/llms.txt
+Discovery: https://sipiteno.com/.well-known/x402
 
 Published in the [official MCP registry](https://registry.modelcontextprotocol.io) as `bot.sipi/agent-prechecks` (DNS-verified on sipi.bot). Also available as plain HTTP x402 APIs at [sipiteno.com/x402-catalog](https://sipiteno.com/x402-catalog).
 
@@ -16,7 +21,7 @@ Published in the [official MCP registry](https://registry.modelcontextprotocol.i
 }
 ```
 
-Streamable HTTP, stateless JSON-RPC. Unpaid call → `PaymentRequired` with price metadata → retry with `_meta["x402/payment"]` → result in the same round trip.
+Streamable HTTP, stateless JSON-RPC. Unpaid call returns `PaymentRequired` with price metadata, retry with `_meta["x402/payment"]`, result in the same round trip.
 
 ## What agents actually buy
 
@@ -36,9 +41,10 @@ Start with `list_tools_pricing` (always free) for the full catalog with prices.
 
 ## Files
 
-- `server.json` — MCP registry manifest (remote, streamable-http)
-- `trust-tools.json` — the buyer-trust tool set with URLs and descriptions
-- Catalog: `https://sipiteno.com/.well-known/x402` (all 602 tools with prices)
+- `server.json`: MCP registry manifest (remote, streamable-http)
+- `trust-tools.json`: the buyer-trust tool set with URLs and descriptions
+- Catalog: `https://sipiteno.com/.well-known/x402` (live tools with prices)
+- Full tool list: `https://sipiteno.com/llms.txt`
 
 Signals, not guarantees.
 
@@ -52,3 +58,4 @@ Signals, not guarantees.
 
 Every route has a free preview (append `-preview`) that returns the same result with `charged:false`.
 
+Contact: sales@sipiteno.com. Website: https://sipiteno.com
